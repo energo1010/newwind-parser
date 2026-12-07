@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<yml_catalog date="2026-12-06 11:07">
+<yml_catalog date="2026-12-07 12:20">
   <shop>
     <name>NewWind</name>
     <company>NewWind</company>
@@ -16,9 +16,9 @@
         <price>1000</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>561 відгук</name>
+        <name>564 відгуків</name>
         <vendorCode>NW-1</vendorCode>
-        <description>&lt;![CDATA[561 відгук — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[564 відгуків — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="NW-2" available="true">
         <url>https://newwind.net.ua/ua/</url>
@@ -250,20 +250,20 @@
         <price>42773635</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>5210603100</vendorCode>
         <picture>https://images.prom.ua/7143165538_w249_h200_vityazhnij-ventilyator-dlya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="5210072400" available="true">
         <url>https://newwind.net.ua/ua/p1320126930-vytyazhnoj-ventilyator-soler.html</url>
         <price>21681844</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>5210072400</vendorCode>
         <picture>https://images.prom.ua/2812002088_w249_h200_vityazhnij-ventilyator-soler.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="5311639900" available="true">
         <url>https://newwind.net.ua/ua/p1914983056-vytyazhnoj-ventilyator-soler.html</url>
@@ -280,10 +280,10 @@
         <price>36473100</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>5210400700</vendorCode>
         <picture>https://images.prom.ua/2801876943_w249_h200_vityazhnij-ventilyator-soler.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="5210104500" available="true">
         <url>https://newwind.net.ua/ua/p1667397092-vytyazhnoj-ventilyator-soler.html</url>
@@ -830,10 +830,10 @@
         <price>34132900</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>5210217900</vendorCode>
         <picture>https://images.prom.ua/4381431536_w249_h200_vityazhnij-ventilyator-dlya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="5210218000" available="true">
         <url>https://newwind.net.ua/ua/p1804479054-vytyazhnoj-ventilyator-dlya.html</url>
@@ -1090,10 +1090,10 @@
         <price>116299885</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>Новинка–15%Залишилось 33 дні</name>
+        <name>Новинка–15%Залишилось 32 дні</name>
         <vendorCode>5210021200</vendorCode>
         <picture>https://images.prom.ua/6974763505_w249_h200_vityazhnij-ventilyator-z.jpg</picture>
-        <description>&lt;![CDATA[Новинка–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[Новинка–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="5210620400" available="true">
         <url>https://newwind.net.ua/ua/p2904243682-vytyazhnoj-ventilyator-dlya.html</url>
@@ -1260,10 +1260,10 @@
         <price>36593452</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>Топ–6%Залишилось 33 дні</name>
+        <name>Топ–6%Залишилось 32 дні</name>
         <vendorCode>100WHITE</vendorCode>
         <picture>https://images.prom.ua/7680541853_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
-        <description>&lt;![CDATA[Топ–6%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[Топ–6%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="WHITE" available="true">
         <url>https://newwind.net.ua/ua/p2757972622-modul-ckrytogo-montazha.html</url>
@@ -1340,10 +1340,10 @@
         <price>36593452</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–6%Залишилось 33 дні</name>
+        <name>–6%Залишилось 32 дні</name>
         <vendorCode>100BLACK</vendorCode>
         <picture>https://images.prom.ua/7680799471_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
-        <description>&lt;![CDATA[–6%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–6%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="100tsBLACK" available="true">
         <url>https://newwind.net.ua/ua/p2766815922-vytyazhnoj-ventilyator-skrytogo.html</url>
@@ -1410,10 +1410,10 @@
         <price>36593452</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–6%Залишилось 33 дні</name>
+        <name>–6%Залишилось 32 дні</name>
         <vendorCode>100GREY</vendorCode>
         <picture>https://images.prom.ua/7687401324_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
-        <description>&lt;![CDATA[–6%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–6%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="100tsGREY" available="true">
         <url>https://newwind.net.ua/ua/p2814218337-vytyazhnoj-ventilyator-skrytogo.html</url>
@@ -1510,10 +1510,10 @@
         <price>59275380</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–9%Залишилось 33 дні</name>
+        <name>–9%Залишилось 32 дні</name>
         <vendorCode>TEZ-SPWHITE100cz</vendorCode>
         <picture>https://images.prom.ua/7685517662_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
-        <description>&lt;![CDATA[–9%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–9%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="TEZ-SPWHITE100crz" available="true">
         <url>https://newwind.net.ua/ua/p2943665305-vytyazhnoj-ventilyator-skrytogo.html</url>
@@ -1540,10 +1540,10 @@
         <price>59275380</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–9%Залишилось 33 дні</name>
+        <name>–9%Залишилось 32 дні</name>
         <vendorCode>TEZ-SPBLACK100cz</vendorCode>
         <picture>https://images.prom.ua/7143306279_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
-        <description>&lt;![CDATA[–9%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–9%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="TEZ-SPBLACK100crz" available="true">
         <url>https://newwind.net.ua/ua/p2944054617-vytyazhnoj-ventilyator-skrytogo.html</url>
@@ -2424,16 +2424,6 @@
         <vendorCode>ALAV-C250</vendorCode>
         <picture>https://images.prom.ua/7331759172_w249_h200_reshitka-ventilyatsijna-krugla.jpg</picture>
         <description>&lt;![CDATA[Решітка вентиляційна кругла алюмінієва зовнішня фасадна з сіткою ALAV-250 діаметр 250 мм сірий — купити в інтернет-магазині NewWind.]]&gt;</description>
-      </offer>
-      <offer id="02-368" available="true">
-        <url>https://newwind.net.ua/ua/p2140299533-reshetka-ventilyatsionnaya-plastikovaya.html</url>
-        <price>397</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <name>Шнурок</name>
-        <vendorCode>02-368</vendorCode>
-        <picture>https://images.prom.ua/5568725775_w249_h200_reshitka-ventilyatsijna-plastikova.jpg</picture>
-        <description>&lt;![CDATA[Шнурок — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="ELC-315" available="true">
         <url>https://newwind.net.ua/ua/p2177182241-reshetka-ventilyatsionnaya-kruglaya.html</url>
@@ -3520,40 +3510,40 @@
         <price>730621</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>01-053</vendorCode>
         <picture>https://images.prom.ua/2797727396_w249_h200_ventilyator-vityazhnij-dlya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="01-060" available="true">
         <url>https://newwind.net.ua/ua/p1315728164-vytyazhnoj-ventilyator-airroxy.html</url>
         <price>13791172</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>Топ–15%Залишилось 33 дні</name>
+        <name>Топ–15%Залишилось 32 дні</name>
         <vendorCode>01-060</vendorCode>
         <picture>https://images.prom.ua/4996625623_w249_h200_ventilyator-vityazhnij-airroxy.jpg</picture>
-        <description>&lt;![CDATA[Топ–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[Топ–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="01-095" available="true">
         <url>https://newwind.net.ua/ua/p1316412396-vytyazhnoj-ventilyator-dlya.html</url>
         <price>925786</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>01-095</vendorCode>
         <picture>https://images.prom.ua/5064105063_w249_h200_ventilyator-vityazhnij-dlya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="01-090" available="true">
         <url>https://newwind.net.ua/ua/p1315858208-vytyazhnoj-ventilyator-dlya.html</url>
         <price>822699</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>01-090</vendorCode>
         <picture>https://images.prom.ua/2797727396_w249_h200_ventilyator-vityazhnij-dlya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="01-005" available="true">
         <url>https://newwind.net.ua/ua/p1316443278-vytyazhnoj-ventilyator-dlya.html</url>
@@ -3570,10 +3560,10 @@
         <price>15551322</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>01-040</vendorCode>
         <picture>https://images.prom.ua/2799812713_w249_h200_ventilyator-vityazhnij-kruglij.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="01-001" available="true">
         <url>https://newwind.net.ua/ua/p1316423051-vytyazhnoj-ventilyator-dlya.html</url>
@@ -4080,10 +4070,10 @@
         <price>999849</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>01-080</vendorCode>
         <picture>https://images.prom.ua/6973156749_w249_h200_ventilyator-vityazhnij-dlya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="01-083" available="true">
         <url>https://newwind.net.ua/ua/p2852271776-vytyazhnoj-ventilyator-dlya.html</url>
@@ -7605,16 +7595,6 @@
         <picture>https://images.prom.ua/3274799766_w249_h200_panel-dlya-vityazhnih.jpg</picture>
         <description>&lt;![CDATA[Панель для витяжних вентиляторів і решітки AirRoxy BLACK Glass dRim  100/125 скляна чорна глянець 01-172 — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
-      <offer id="01-183" available="true">
-        <url>https://newwind.net.ua/ua/p1527144073-panel-dlya-vytyazhnyh.html</url>
-        <price>316</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <name>Панель для витяжних вентиляторів і решітки пластикова АБС білий глянець AirRoxy White Gloss Plexi 01-183</name>
-        <vendorCode>01-183</vendorCode>
-        <picture>https://images.prom.ua/7665579248_w249_h200_panel-dlya-vityazhnih.jpg</picture>
-        <description>&lt;![CDATA[Панель для витяжних вентиляторів і решітки пластикова АБС білий глянець AirRoxy White Gloss Plexi 01-183 — купити в інтернет-магазині NewWind.]]&gt;</description>
-      </offer>
       <offer id="01-188" available="true">
         <url>https://newwind.net.ua/ua/p1752729379-panel-dlya-vytyazhnyh.html</url>
         <price>1359</price>
@@ -9485,16 +9465,6 @@
         <picture>https://images.prom.ua/3680593590_w249_h200_revizijni-dvertsyata-bez.jpg</picture>
         <description>&lt;![CDATA[Ревізійні дверцята без замка airRoxy 30/30 білий 02-808A — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
-      <offer id="02-805А" available="true">
-        <url>https://newwind.net.ua/ua/p1587011232-revizionnyj-lyuk-airroxy.html</url>
-        <price>235</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <name>Ревізійні дверцята без замка AirRoxy 15/30 білий 02-805</name>
-        <vendorCode>02-805А</vendorCode>
-        <picture>https://images.prom.ua/3680593590_w249_h200_revizijni-dvertsyata-bez.jpg</picture>
-        <description>&lt;![CDATA[Ревізійні дверцята без замка AirRoxy 15/30 білий 02-805 — купити в інтернет-магазині NewWind.]]&gt;</description>
-      </offer>
       <offer id="02-811A" available="true">
         <url>https://newwind.net.ua/ua/p1651297131-revizionnyj-lyuk-bez.html</url>
         <price>812</price>
@@ -9653,16 +9623,6 @@
         <name>Новинка</name>
         <vendorCode>02-808AGR</vendorCode>
         <picture>https://images.prom.ua/4666697342_w249_h200_revizijni-dvertsyata-bez.jpg</picture>
-        <description>&lt;![CDATA[Новинка — купити в інтернет-магазині NewWind.]]&gt;</description>
-      </offer>
-      <offer id="02-809АGR" available="true">
-        <url>https://newwind.net.ua/ua/p1887965435-revizionnyj-lyuk-bez.html</url>
-        <price>445</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <name>Новинка</name>
-        <vendorCode>02-809АGR</vendorCode>
-        <picture>https://images.prom.ua/4666747555_w249_h200_revizijni-dvertsyata-bez.jpg</picture>
         <description>&lt;![CDATA[Новинка — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="02-811AGR" available="true">
@@ -9870,10 +9830,10 @@
         <price>1200840</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–30%Залишилось 14 днів</name>
+        <name>–30%Залишилось 13 днів</name>
         <vendorCode>VO2448</vendorCode>
         <picture>https://images.prom.ua/6323647015_w249_h200_teploventilyator-stoyachij-i.jpg</picture>
-        <description>&lt;![CDATA[–30%Залишилось 14 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–30%Залишилось 13 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO0025" available="true">
         <url>https://newwind.net.ua/ua/p2181026465-bytovoj-nastolnyj-ventilyator.html</url>
@@ -9910,10 +9870,10 @@
         <price>23281979</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>VO0605</vendorCode>
         <picture>https://images.prom.ua/5742341784_w249_h200_ultrazvukovij-zvolozhuvach-povitrya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO0658" available="true">
         <url>https://newwind.net.ua/ua/p2594334761-bytovoj-nastolnyj-ventilyator.html</url>
@@ -9930,10 +9890,10 @@
         <price>1082920</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>VO0855</vendorCode>
         <picture>https://images.prom.ua/5737122031_w249_h200_ultrazvukovij-usb-zvolozhuvach-povitrya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO1941" available="true">
         <url>https://newwind.net.ua/ua/p2595271243-bytovoj-nastolnyj-ventilyator.html</url>
@@ -9970,10 +9930,10 @@
         <price>14371221</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>VO0849</vendorCode>
         <picture>https://images.prom.ua/6629369404_w249_h200_ultrazvukovij-zvolozhuvach-povitrya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO0020" available="true">
         <url>https://newwind.net.ua/ua/p2181003221-bytovoj-nastolnyj-ventilyator.html</url>
@@ -10000,10 +9960,10 @@
         <price>24352070</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>Новинка–15%Залишилось 33 дні</name>
+        <name>Новинка–15%Залишилось 32 дні</name>
         <vendorCode>VO0443</vendorCode>
         <picture>https://images.prom.ua/7842953449_w249_h200_povitryana-zavisa-volteno.jpg</picture>
-        <description>&lt;![CDATA[Новинка–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[Новинка–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO2137" available="true">
         <url>https://newwind.net.ua/ua/p2183948817-vozduhoochistitel-volteno-vo2137.html</url>
@@ -10040,10 +10000,10 @@
         <price>80376831</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>VO2138</vendorCode>
         <picture>https://images.prom.ua/5744309860_w249_h200_ochischuvach-povitrya-volteno.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO0857" available="true">
         <url>https://newwind.net.ua/ua/p2190185005-ultrazvukovoj-uvlazhnitel-vozduha.html</url>
@@ -10060,30 +10020,30 @@
         <price>23181970</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>VO2140</vendorCode>
         <picture>https://images.prom.ua/5742401430_w249_h200_zvolozhuvach-povitrya-z.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO0854" available="true">
         <url>https://newwind.net.ua/ua/p2191917171-ultrazvukovoj-uvlazhnitel-vozduha.html</url>
         <price>27352325</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>VO0854</vendorCode>
         <picture>https://images.prom.ua/5743729578_w249_h200_ultrazvukovij-zvolozhuvach-povitrya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO3001" available="true">
         <url>https://newwind.net.ua/ua/p2191938577-ultrazvukovoj-uvlazhnitel-distantsionnym.html</url>
         <price>34692949</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>VO3001</vendorCode>
         <picture>https://images.prom.ua/5743776124_w249_h200_ultrazvukovij-zvolozhuvach-povitrya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO0848" available="true">
         <url>https://newwind.net.ua/ua/p2593578281-ultrazvukovoj-uvlazhnitel-vozduha.html</url>
@@ -10100,10 +10060,10 @@
         <price>20781766</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>VO0276</vendorCode>
         <picture>https://images.prom.ua/5175113322_w249_h200_maslyanij-radiator-obigrivach.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO2564" available="true">
         <url>https://newwind.net.ua/ua/p2607476176-bytovoj-napolnyj-ventilyator.html</url>
@@ -10130,10 +10090,10 @@
         <price>16441397</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 33 дні</name>
+        <name>–15%Залишилось 32 дні</name>
         <vendorCode>VO0278</vendorCode>
         <picture>https://images.prom.ua/6899182835_w249_h200_obigrivach-keramichnij-povorotnij.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 33 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 32 дні — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO2557" available="true">
         <url>https://newwind.net.ua/ua/p3028043700-bytovoj-napolnyj-ventilyator.html</url>
@@ -10694,6 +10654,16 @@
         <vendorCode>02-212</vendorCode>
         <picture>https://images.prom.ua/3501682765_w249_h200_reshitka-ventilyatsijna-krugla.jpg</picture>
         <description>&lt;![CDATA[Решітка вентиляційна кругла пластикова  AirRoxy AOzS 70 white діаметр 70 мм біла 02-212 — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
+      <offer id="02-368" available="true">
+        <url>https://newwind.net.ua/ua/p2140299533-reshetka-ventilyatsionnaya-plastikovaya.html</url>
+        <price>397</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Шнурок</name>
+        <vendorCode>02-368</vendorCode>
+        <picture>https://images.prom.ua/5568725775_w249_h200_reshitka-ventilyatsijna-plastikova.jpg</picture>
+        <description>&lt;![CDATA[Шнурок — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="02-118" available="true">
         <url>https://newwind.net.ua/ua/p2390749983-reshetka-dvernaya-vtulka.html</url>
@@ -11505,6 +11475,16 @@
         <picture>https://images.prom.ua/6988075006_w249_h200_ventilyator-vityazhnij-airroxy.jpg</picture>
         <description>&lt;![CDATA[Вентилятор витяжний AirRoxy dRim 125 RMS BB на кулькових підшипниках з таймером і датчиком руху пластиковою панеллю Сірий ABC — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
+      <offer id="01-183" available="true">
+        <url>https://newwind.net.ua/ua/p1527144073-panel-dlya-vytyazhnyh.html</url>
+        <price>316</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Панель для витяжних вентиляторів і решітки пластикова АБС білий глянець AirRoxy White Gloss Plexi 01-183</name>
+        <vendorCode>01-183</vendorCode>
+        <picture>https://images.prom.ua/7665579248_w249_h200_panel-dlya-vityazhnih.jpg</picture>
+        <description>&lt;![CDATA[Панель для витяжних вентиляторів і решітки пластикова АБС білий глянець AirRoxy White Gloss Plexi 01-183 — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
       <offer id="5211360500" available="true">
         <url>https://newwind.net.ua/ua/p1694069786-kanalnyj-ventilyator-soler.html</url>
         <price>18035</price>
@@ -11605,6 +11585,16 @@
         <picture>https://images.prom.ua/7333627841_w249_h200_difuzor-alyuminiyevij-kvadratnij.jpg</picture>
         <description>&lt;![CDATA[Дифузор алюмінієвий квадратний припливний витяжний CDSB-520 — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
+      <offer id="02-805А" available="true">
+        <url>https://newwind.net.ua/ua/p1587011232-revizionnyj-lyuk-airroxy.html</url>
+        <price>235</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Ревізійні дверцята без замка AirRoxy 15/30 білий 02-805</name>
+        <vendorCode>02-805А</vendorCode>
+        <picture>https://images.prom.ua/3680593590_w249_h200_revizijni-dvertsyata-bez.jpg</picture>
+        <description>&lt;![CDATA[Ревізійні дверцята без замка AirRoxy 15/30 білий 02-805 — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
       <offer id="02-805" available="true">
         <url>https://newwind.net.ua/ua/p1458125132-revizionnyj-lyuk-airroxy.html</url>
         <price>268</price>
@@ -11634,6 +11624,16 @@
         <vendorCode>02-806АGR</vendorCode>
         <picture>https://images.prom.ua/4666670277_w249_h200_revizijni-dvertsyata-bez.jpg</picture>
         <description>&lt;![CDATA[Ревізійні дверцята без замка AirRoxy 20/30 02-806АGR чорний графит — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
+      <offer id="02-809АGR" available="true">
+        <url>https://newwind.net.ua/ua/p1887965435-revizionnyj-lyuk-bez.html</url>
+        <price>445</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Новинка</name>
+        <vendorCode>02-809АGR</vendorCode>
+        <picture>https://images.prom.ua/4666747555_w249_h200_revizijni-dvertsyata-bez.jpg</picture>
+        <description>&lt;![CDATA[Новинка — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="20143049" available="true">
         <url>https://newwind.net.ua/ua/p1793671429-gazovyj-protochnyj-vodonagrevatel.html</url>
