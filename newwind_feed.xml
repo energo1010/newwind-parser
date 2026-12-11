@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<yml_catalog date="2026-12-10 17:27">
+<yml_catalog date="2026-12-11 18:50">
   <shop>
     <name>NewWind</name>
     <company>NewWind</company>
@@ -16,9 +16,9 @@
         <price>1000</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>564 відгуків</name>
+        <name>565 відгуків</name>
         <vendorCode>NW-1</vendorCode>
-        <description>&lt;![CDATA[564 відгуків — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[565 відгуків — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="NW-2" available="true">
         <url>https://newwind.net.ua/ua/</url>
@@ -250,20 +250,20 @@
         <price>42773635</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
+        <name>–15%Залишилось 28 днів</name>
         <vendorCode>5210603100</vendorCode>
         <picture>https://images.prom.ua/7143165538_w249_h200_vityazhnij-ventilyator-dlya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="5210072400" available="true">
         <url>https://newwind.net.ua/ua/p1320126930-vytyazhnoj-ventilyator-soler.html</url>
         <price>21681844</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
+        <name>–15%Залишилось 28 днів</name>
         <vendorCode>5210072400</vendorCode>
         <picture>https://images.prom.ua/2812002088_w249_h200_vityazhnij-ventilyator-soler.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="5311639900" available="true">
         <url>https://newwind.net.ua/ua/p1914983056-vytyazhnoj-ventilyator-soler.html</url>
@@ -280,10 +280,10 @@
         <price>36473100</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
+        <name>–15%Залишилось 28 днів</name>
         <vendorCode>5210400700</vendorCode>
         <picture>https://images.prom.ua/2801876943_w249_h200_vityazhnij-ventilyator-soler.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="5210104500" available="true">
         <url>https://newwind.net.ua/ua/p1667397092-vytyazhnoj-ventilyator-soler.html</url>
@@ -830,10 +830,10 @@
         <price>34132900</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
+        <name>–15%Залишилось 28 днів</name>
         <vendorCode>5210217900</vendorCode>
         <picture>https://images.prom.ua/4381431536_w249_h200_vityazhnij-ventilyator-dlya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="5210218000" available="true">
         <url>https://newwind.net.ua/ua/p1804479054-vytyazhnoj-ventilyator-dlya.html</url>
@@ -1090,10 +1090,10 @@
         <price>116299885</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>Новинка–15%Залишилось 29 днів</name>
+        <name>Новинка–15%Залишилось 28 днів</name>
         <vendorCode>5210021200</vendorCode>
         <picture>https://images.prom.ua/6974763505_w249_h200_vityazhnij-ventilyator-z.jpg</picture>
-        <description>&lt;![CDATA[Новинка–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[Новинка–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="5210620400" available="true">
         <url>https://newwind.net.ua/ua/p2904243682-vytyazhnoj-ventilyator-dlya.html</url>
@@ -1270,10 +1270,10 @@
         <price>36593452</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–6%Залишилось 29 днів</name>
+        <name>–6%Залишилось 28 днів</name>
         <vendorCode>100BLACK</vendorCode>
         <picture>https://images.prom.ua/7680799471_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
-        <description>&lt;![CDATA[–6%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–6%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="100tsBLACK" available="true">
         <url>https://newwind.net.ua/ua/p2766815922-vytyazhnoj-ventilyator-skrytogo.html</url>
@@ -1325,76 +1325,6 @@
         <picture>https://images.prom.ua/7682327946_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
         <description>&lt;![CDATA[Витяжний вентилятор прихованого монтажу з таймером та датчиком вологості airRoxy dRim 125 hs bb чорний — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
-      <offer id="GREY" available="true">
-        <url>https://newwind.net.ua/ua/p2814212963-modul-ckrytogo-montazha.html</url>
-        <price>2280</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <name>Модуль прихованого монтажу для вентиляторів airRoxy dRim 100 та 125 мм сірий</name>
-        <vendorCode>GREY</vendorCode>
-        <picture>https://images.prom.ua/7687401324_w249_h200_modul-prihovanogo-montazhu.jpg</picture>
-        <description>&lt;![CDATA[Модуль прихованого монтажу для вентиляторів airRoxy dRim 100 та 125 мм сірий — купити в інтернет-магазині NewWind.]]&gt;</description>
-      </offer>
-      <offer id="100GREY" available="true">
-        <url>https://newwind.net.ua/ua/p2814217379-vytyazhnoj-ventilyator-skrytogo.html</url>
-        <price>36593452</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <name>–6%Залишилось 29 днів</name>
-        <vendorCode>100GREY</vendorCode>
-        <picture>https://images.prom.ua/7687401324_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
-        <description>&lt;![CDATA[–6%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
-      </offer>
-      <offer id="100tsGREY" available="true">
-        <url>https://newwind.net.ua/ua/p2814218337-vytyazhnoj-ventilyator-skrytogo.html</url>
-        <price>4353</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <name>Витяжний вентилятор прихованого монтажу з таймером на кулькових підшипниках airRoxy dRim 100 ts bb сірий</name>
-        <vendorCode>100tsGREY</vendorCode>
-        <picture>https://images.prom.ua/7687401324_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
-        <description>&lt;![CDATA[Витяжний вентилятор прихованого монтажу з таймером на кулькових підшипниках airRoxy dRim 100 ts bb сірий — купити в інтернет-магазині NewWind.]]&gt;</description>
-      </offer>
-      <offer id="100hsGREY" available="true">
-        <url>https://newwind.net.ua/ua/p2814218772-vytyazhnoj-ventilyator-skrytogo.html</url>
-        <price>4500</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <name>Витяжний вентилятор прихованого монтажу з таймером та датчиком вологості airRoxy dRim 100 hs bb сірий</name>
-        <vendorCode>100hsGREY</vendorCode>
-        <picture>https://images.prom.ua/7687401324_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
-        <description>&lt;![CDATA[Витяжний вентилятор прихованого монтажу з таймером та датчиком вологості airRoxy dRim 100 hs bb сірий — купити в інтернет-магазині NewWind.]]&gt;</description>
-      </offer>
-      <offer id="125GREY" available="true">
-        <url>https://newwind.net.ua/ua/p2814220618-vytyazhnoj-ventilyator-skrytogo.html</url>
-        <price>3854</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <name>Витяжний вентилятор прихованого монтажу на кулькових підшипниках airRoxy dRim 125 s bb сірий</name>
-        <vendorCode>125GREY</vendorCode>
-        <picture>https://images.prom.ua/7687401324_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
-        <description>&lt;![CDATA[Витяжний вентилятор прихованого монтажу на кулькових підшипниках airRoxy dRim 125 s bb сірий — купити в інтернет-магазині NewWind.]]&gt;</description>
-      </offer>
-      <offer id="125tsGREY" available="true">
-        <url>https://newwind.net.ua/ua/p2814227665-vytyazhnoj-ventilyator-skrytogo.html</url>
-        <price>4544</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <name>Витяжний вентилятор прихованого монтажу з таймером на кулькових підшипниках  airRoxy dRim 125 ts bb сірий</name>
-        <vendorCode>125tsGREY</vendorCode>
-        <picture>https://images.prom.ua/7687401324_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
-        <description>&lt;![CDATA[Витяжний вентилятор прихованого монтажу з таймером на кулькових підшипниках  airRoxy dRim 125 ts bb сірий — купити в інтернет-магазині NewWind.]]&gt;</description>
-      </offer>
-      <offer id="125hsGREY" available="true">
-        <url>https://newwind.net.ua/ua/p2814232009-vytyazhnoj-ventilyator-skrytogo.html</url>
-        <price>4694</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <name>Витяжний вентилятор прихованого монтажу з таймером та датчиком вологості airRoxy dRim 125 hs bb сірий</name>
-        <vendorCode>125hsGREY</vendorCode>
-        <picture>https://images.prom.ua/7687401324_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
-        <description>&lt;![CDATA[Витяжний вентилятор прихованого монтажу з таймером та датчиком вологості airRoxy dRim 125 hs bb сірий — купити в інтернет-магазині NewWind.]]&gt;</description>
-      </offer>
       <offer id="TEZ-SPWHITE" available="true">
         <url>https://newwind.net.ua/ua/p2940925757-modul-ckrytogo-montazha.html</url>
         <price>2280</price>
@@ -1440,10 +1370,10 @@
         <price>59275380</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–9%Залишилось 29 днів</name>
+        <name>–9%Залишилось 28 днів</name>
         <vendorCode>TEZ-SPWHITE100cz</vendorCode>
         <picture>https://images.prom.ua/7685517662_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
-        <description>&lt;![CDATA[–9%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–9%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="TEZ-SPWHITE100crz" available="true">
         <url>https://newwind.net.ua/ua/p2943665305-vytyazhnoj-ventilyator-skrytogo.html</url>
@@ -1470,10 +1400,10 @@
         <price>59275380</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–9%Залишилось 29 днів</name>
+        <name>–9%Залишилось 28 днів</name>
         <vendorCode>TEZ-SPBLACK100cz</vendorCode>
         <picture>https://images.prom.ua/7143306279_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
-        <description>&lt;![CDATA[–9%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–9%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="TEZ-SPBLACK100crz" available="true">
         <url>https://newwind.net.ua/ua/p2944054617-vytyazhnoj-ventilyator-skrytogo.html</url>
@@ -3440,40 +3370,40 @@
         <price>730621</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
+        <name>–15%Залишилось 28 днів</name>
         <vendorCode>01-053</vendorCode>
         <picture>https://images.prom.ua/2797727396_w249_h200_ventilyator-vityazhnij-dlya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="01-060" available="true">
         <url>https://newwind.net.ua/ua/p1315728164-vytyazhnoj-ventilyator-airroxy.html</url>
         <price>13791172</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>Топ–15%Залишилось 29 днів</name>
+        <name>Топ–15%Залишилось 28 днів</name>
         <vendorCode>01-060</vendorCode>
         <picture>https://images.prom.ua/4996625623_w249_h200_ventilyator-vityazhnij-airroxy.jpg</picture>
-        <description>&lt;![CDATA[Топ–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[Топ–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="01-095" available="true">
         <url>https://newwind.net.ua/ua/p1316412396-vytyazhnoj-ventilyator-dlya.html</url>
         <price>925786</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
+        <name>–15%Залишилось 28 днів</name>
         <vendorCode>01-095</vendorCode>
         <picture>https://images.prom.ua/5064105063_w249_h200_ventilyator-vityazhnij-dlya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="01-090" available="true">
         <url>https://newwind.net.ua/ua/p1315858208-vytyazhnoj-ventilyator-dlya.html</url>
         <price>822699</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
+        <name>–15%Залишилось 28 днів</name>
         <vendorCode>01-090</vendorCode>
         <picture>https://images.prom.ua/2797727396_w249_h200_ventilyator-vityazhnij-dlya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="01-005" available="true">
         <url>https://newwind.net.ua/ua/p1316443278-vytyazhnoj-ventilyator-dlya.html</url>
@@ -3490,10 +3420,10 @@
         <price>15551322</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
+        <name>–15%Залишилось 28 днів</name>
         <vendorCode>01-040</vendorCode>
         <picture>https://images.prom.ua/2799812713_w249_h200_ventilyator-vityazhnij-kruglij.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="01-001" available="true">
         <url>https://newwind.net.ua/ua/p1316423051-vytyazhnoj-ventilyator-dlya.html</url>
@@ -3604,16 +3534,6 @@
         <vendorCode>01-064</vendorCode>
         <picture>https://images.prom.ua/2797357249_w249_h200_ventilyator-vityazhnij-z.jpg</picture>
         <description>&lt;![CDATA[ТАЙМЕР+ДАТЧИК ВОЛОГИ — купити в інтернет-магазині NewWind.]]&gt;</description>
-      </offer>
-      <offer id="01-070" available="true">
-        <url>https://newwind.net.ua/ua/p1454905014-vytyazhnoj-ventilyator-datchikom.html</url>
-        <price>2414</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <name>Вентилятор витяжний з датчиком вологості та таймером АirRoxy dRim 125 HS BB білий  01-070</name>
-        <vendorCode>01-070</vendorCode>
-        <picture>https://images.prom.ua/2797357249_w249_h200_ventilyator-vityazhnij-z.jpg</picture>
-        <description>&lt;![CDATA[Вентилятор витяжний з датчиком вологості та таймером АirRoxy dRim 125 HS BB білий  01-070 — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="01-097" available="true">
         <url>https://newwind.net.ua/ua/p1458366470-vytyazhnoj-ventilyator-dlya.html</url>
@@ -4000,10 +3920,10 @@
         <price>999849</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
+        <name>–15%Залишилось 28 днів</name>
         <vendorCode>01-080</vendorCode>
         <picture>https://images.prom.ua/6973156749_w249_h200_ventilyator-vityazhnij-dlya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="01-083" available="true">
         <url>https://newwind.net.ua/ua/p2852271776-vytyazhnoj-ventilyator-dlya.html</url>
@@ -4544,16 +4464,6 @@
         <vendorCode>02-474</vendorCode>
         <picture>https://images.prom.ua/5885600862_w249_h200_trimach-zyednuvach-dlya-plastikovih.jpg</picture>
         <description>&lt;![CDATA[Тримач-з'єднувач для пластикових повітроводів діаметром 125 мм airRoxy (2шт) (02-474) — купити в інтернет-магазині NewWind.]]&gt;</description>
-      </offer>
-      <offer id="03-002А" available="true">
-        <url>https://newwind.net.ua/ua/p2298391240-vozduhovod-kruglyj-alyuminievyj.html</url>
-        <price>480</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <name>Повітропровід круглий алюмінієвий неізольований гнучкий діаметром 80 мм довжина 3 м 03-002A</name>
-        <vendorCode>03-002А</vendorCode>
-        <picture>https://images.prom.ua/6137738552_w249_h200_povitroprovid-kruglij-alyuminiyevij.jpg</picture>
-        <description>&lt;![CDATA[Повітропровід круглий алюмінієвий неізольований гнучкий діаметром 80 мм довжина 3 м 03-002A — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="02-525" available="true">
         <url>https://newwind.net.ua/ua/p2302826947-derzhatel-soedinitel-dlya.html</url>
@@ -8247,7 +8157,7 @@
       </offer>
       <offer id="КДКпф150" available="true">
         <url>https://newwind.net.ua/ua/p1789791824-klapan-drosselnyj-kruglyj.html</url>
-        <price>307</price>
+        <price>338</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан дросельний круглий оцинкований з ручкою і заслонкою150 мм КДКп</name>
@@ -8267,7 +8177,7 @@
       </offer>
       <offer id="КДКпф200" available="true">
         <url>https://newwind.net.ua/ua/p1789793226-klapan-drosselnyj-kruglyj.html</url>
-        <price>380</price>
+        <price>419</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан дросельний круглий оцинкований з ручкою і заслінкою 200 мм КДКп</name>
@@ -8287,7 +8197,7 @@
       </offer>
       <offer id="КДКпф250" available="true">
         <url>https://newwind.net.ua/ua/p1789795536-klapan-drosselnyj-kruglyj.html</url>
-        <price>531</price>
+        <price>586</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан дросельний круглий оцинкований з ручкою і заслінкою 250 мм КДКп</name>
@@ -8297,7 +8207,7 @@
       </offer>
       <offer id="КДКпф315" available="true">
         <url>https://newwind.net.ua/ua/p1789798191-klapan-drosselnyj-kruglyj.html</url>
-        <price>607</price>
+        <price>669</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан дросельний круглий оцинкований з ручкою і заслінкою 315 мм КДКп</name>
@@ -8307,7 +8217,7 @@
       </offer>
       <offer id="КЗКф200" available="true">
         <url>https://newwind.net.ua/ua/p1789813431-klapan-obratnyj-kruglyj.html</url>
-        <price>292</price>
+        <price>322</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан зворотний круглий оцинкований вентиляційний 200 мм КЗК</name>
@@ -8317,7 +8227,7 @@
       </offer>
       <offer id="КЗКф250" available="true">
         <url>https://newwind.net.ua/ua/p1789814460-klapan-obratnyj-kruglyj.html</url>
-        <price>372</price>
+        <price>411</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан зворотний круглий оцинкований вентиляційний 250 мм КЗК</name>
@@ -8327,7 +8237,7 @@
       </offer>
       <offer id="КЗКф315" available="true">
         <url>https://newwind.net.ua/ua/p1789816820-klapan-obratnyj-kruglyj.html</url>
-        <price>491</price>
+        <price>542</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан зворотний круглий оцинкований вентиляційний 315 мм КЗК</name>
@@ -8337,7 +8247,7 @@
       </offer>
       <offer id="ФКф100" available="true">
         <url>https://newwind.net.ua/ua/p1791591455-filtr-kassetnyj-kruglyj.html</url>
-        <price>1249</price>
+        <price>1377</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Фільтр касетний круглий  для вентиляції  ФК 100 мм</name>
@@ -8347,7 +8257,7 @@
       </offer>
       <offer id="ВГКф100" available="true">
         <url>https://newwind.net.ua/ua/p1791691882-vstavka-gibkaya-kruglaya.html</url>
-        <price>218</price>
+        <price>240</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Вставка гнучка кругла для вентиляції з оцинкованої сталі 100 мм ВГК</name>
@@ -8357,7 +8267,7 @@
       </offer>
       <offer id="ВГКф125" available="true">
         <url>https://newwind.net.ua/ua/p1791709229-vstavka-gibkaya-kruglaya.html</url>
-        <price>254</price>
+        <price>280</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Вставка гнучка кругла для вентиляції з оцинкованої сталі 125 мм ВГК</name>
@@ -8367,7 +8277,7 @@
       </offer>
       <offer id="ВГКф150" available="true">
         <url>https://newwind.net.ua/ua/p1793364017-vstavka-gibkaya-kruglaya.html</url>
-        <price>286</price>
+        <price>315</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Вставка гнучка кругла для вентиляції з оцинкованої сталі 150 мм ВГК</name>
@@ -8377,7 +8287,7 @@
       </offer>
       <offer id="ВГКф200" available="true">
         <url>https://newwind.net.ua/ua/p1793364905-vstavka-gibkaya-kruglaya.html</url>
-        <price>369</price>
+        <price>406</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Вставка гнучка кругла для вентиляції з оцинкованої сталі 200 мм ВГК</name>
@@ -8387,7 +8297,7 @@
       </offer>
       <offer id="ВГКф250" available="true">
         <url>https://newwind.net.ua/ua/p1793369570-vstavka-gibkaya-kruglaya.html</url>
-        <price>421</price>
+        <price>464</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Вставка гнучка кругла для вентиляції з оцинкованої сталі 250 мм ВГК</name>
@@ -8397,7 +8307,7 @@
       </offer>
       <offer id="ВГКф315" available="true">
         <url>https://newwind.net.ua/ua/p1793370786-vstavka-gibkaya-kruglaya.html</url>
-        <price>545</price>
+        <price>600</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Вставка гнучка кругла для вентиляції з оцинкованої сталі 315 мм ВГК</name>
@@ -8407,7 +8317,7 @@
       </offer>
       <offer id="ФКф125" available="true">
         <url>https://newwind.net.ua/ua/p1793647323-filtr-kassetnyj-kruglyj.html</url>
-        <price>1372</price>
+        <price>1513</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Фільтр касетний круглий  для вентиляції  ФК 125 мм</name>
@@ -8417,7 +8327,7 @@
       </offer>
       <offer id="ФКф150" available="true">
         <url>https://newwind.net.ua/ua/p1793652816-filtr-kassetnyj-kruglyj.html</url>
-        <price>1424</price>
+        <price>1570</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Фільтр касетний круглий  для вентиляції  ФК 150 мм</name>
@@ -8427,7 +8337,7 @@
       </offer>
       <offer id="ФКф200" available="true">
         <url>https://newwind.net.ua/ua/p1793655962-filtr-kassetnyj-kruglyj.html</url>
-        <price>1756</price>
+        <price>1936</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Фільтр касетний круглий  для вентиляції  ФК 200 мм</name>
@@ -8437,7 +8347,7 @@
       </offer>
       <offer id="ФКф250" available="true">
         <url>https://newwind.net.ua/ua/p1793658117-filtr-kassetnyj-kruglyj.html</url>
-        <price>2108</price>
+        <price>2324</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Фільтр касетний круглий  для вентиляції  ФК 250 мм</name>
@@ -8447,7 +8357,7 @@
       </offer>
       <offer id="ФКф315" available="true">
         <url>https://newwind.net.ua/ua/p1793660874-filtr-kassetnyj-kruglyj.html</url>
-        <price>2708</price>
+        <price>2983</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Фільтр касетний круглий  для вентиляції  ФК 315 мм</name>
@@ -8457,7 +8367,7 @@
       </offer>
       <offer id="ШКф125-600" available="true">
         <url>https://newwind.net.ua/ua/p1793667996-shumoglushitel-dlya-kruglyh.html</url>
-        <price>1461</price>
+        <price>1610</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Шумоглушник для круглих каналів ШК ф125 довжина 600 мм</name>
@@ -8467,7 +8377,7 @@
       </offer>
       <offer id="ШКф150-600" available="true">
         <url>https://newwind.net.ua/ua/p1794290057-shumoglushitel-dlya-kruglyh.html</url>
-        <price>1651</price>
+        <price>1820</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Шумоглушник для круглих каналів ШК ф150 довжина 600 мм</name>
@@ -8477,7 +8387,7 @@
       </offer>
       <offer id="ШКф150-1000" available="true">
         <url>https://newwind.net.ua/ua/p1794316157-shumoglushitel-dlya-kruglyh.html</url>
-        <price>2258</price>
+        <price>2490</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Шумоглушник для круглих каналів ШК ф150 довжина 1000 мм</name>
@@ -8487,7 +8397,7 @@
       </offer>
       <offer id="ШКф160-600" available="true">
         <url>https://newwind.net.ua/ua/p1794316850-shumoglushitel-dlya-kruglyh.html</url>
-        <price>1651</price>
+        <price>1820</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Шумоглушник для круглих каналів ШК ф160 довжина 600 мм</name>
@@ -8497,7 +8407,7 @@
       </offer>
       <offer id="ШКф160-1000" available="true">
         <url>https://newwind.net.ua/ua/p1794319198-shumoglushitel-dlya-kruglyh.html</url>
-        <price>2258</price>
+        <price>2490</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Шумоглушник для круглих каналів ШК ф160 довжина 1000 мм</name>
@@ -8507,7 +8417,7 @@
       </offer>
       <offer id="ШКф200-1000" available="true">
         <url>https://newwind.net.ua/ua/p1794320594-shumoglushitel-dlya-kruglyh.html</url>
-        <price>2654</price>
+        <price>2925</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Шумоглушник для круглих каналів ШК ф200 довжина 1000 мм</name>
@@ -8517,7 +8427,7 @@
       </offer>
       <offer id="ШКф200-600" available="true">
         <url>https://newwind.net.ua/ua/p1794321264-shumoglushitel-dlya-kruglyh.html</url>
-        <price>1886</price>
+        <price>2090</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Шумоглушник для круглих каналів ШК ф200 довжина 600 мм</name>
@@ -8527,7 +8437,7 @@
       </offer>
       <offer id="ШКф250-600" available="true">
         <url>https://newwind.net.ua/ua/p1794328555-shumoglushitel-dlya-kruglyh.html</url>
-        <price>2125</price>
+        <price>2343</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Шумоглушник для круглих каналів ШК ф250 довжина 600 мм</name>
@@ -8537,7 +8447,7 @@
       </offer>
       <offer id="ШКф250-1000" available="true">
         <url>https://newwind.net.ua/ua/p1794328970-shumoglushitel-dlya-kruglyh.html</url>
-        <price>3190</price>
+        <price>3518</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Шумоглушник для круглих каналів ШК ф250 довжина 1000 мм</name>
@@ -8547,7 +8457,7 @@
       </offer>
       <offer id="ШКф315-600" available="true">
         <url>https://newwind.net.ua/ua/p1794361274-shumoglushitel-dlya-kruglyh.html</url>
-        <price>2581</price>
+        <price>2846</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Шумоглушник для круглих каналів ШК ф315 довжина 600 мм</name>
@@ -8557,7 +8467,7 @@
       </offer>
       <offer id="ШКф315-1000" available="true">
         <url>https://newwind.net.ua/ua/p1794364037-shumoglushitel-dlya-kruglyh.html</url>
-        <price>3978</price>
+        <price>4386</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Шумоглушник для круглих каналів ШК ф315 довжина 1000 мм</name>
@@ -8777,7 +8687,7 @@
       </offer>
       <offer id="BDAф100" available="true">
         <url>https://newwind.net.ua/ua/p2490290031-klapan-obratnyj-kruglyj.html</url>
-        <price>114</price>
+        <price>167</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан зворотний круглий оцинкований вентиляційний з ущільнювачем 100 мм BDA</name>
@@ -8787,7 +8697,7 @@
       </offer>
       <offer id="BDAф125" available="true">
         <url>https://newwind.net.ua/ua/p2490354739-klapan-obratnyj-kruglyj.html</url>
-        <price>145</price>
+        <price>212</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан зворотний круглий оцинкований вентиляційний з ущільнювачем 125 мм BDA</name>
@@ -8797,7 +8707,7 @@
       </offer>
       <offer id="BDA150" available="true">
         <url>https://newwind.net.ua/ua/p2497665980-klapan-obratnyj-kruglyj.html</url>
-        <price>153</price>
+        <price>224</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан зворотний круглий оцинкований вентиляційний з ущільнювачем BDA150 мм</name>
@@ -8897,7 +8807,7 @@
       </offer>
       <offer id="RDф150" available="true">
         <url>https://newwind.net.ua/ua/p2500007492-klapan-drosselnyj-kruglyj.html</url>
-        <price>307</price>
+        <price>338</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан дросельний круглий оцинкований з ручкою і заслонкою 150 мм RD</name>
@@ -8907,7 +8817,7 @@
       </offer>
       <offer id="RDAф200" available="true">
         <url>https://newwind.net.ua/ua/p2500010244-klapan-drosselnyj-kruglyj.html</url>
-        <price>385</price>
+        <price>419</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан дросельний круглий оцинкований з ручкою і заслінкою 200 мм RDA</name>
@@ -8917,7 +8827,7 @@
       </offer>
       <offer id="RDф125" available="true">
         <url>https://newwind.net.ua/ua/p2500012491-klapan-drosselnyj-kruglyj.html</url>
-        <price>277</price>
+        <price>316</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан дросельний круглий оцинкований з ручкою та заслінкою 125 мм RD</name>
@@ -8937,7 +8847,7 @@
       </offer>
       <offer id="КЗКф355" available="true">
         <url>https://newwind.net.ua/ua/p2559338111-klapan-obratnyj-kruglyj.html</url>
-        <price>699</price>
+        <price>769</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан зворотний круглий оцинкований вентиляційний 355 мм КЗК</name>
@@ -8947,7 +8857,7 @@
       </offer>
       <offer id="КЗКф400" available="true">
         <url>https://newwind.net.ua/ua/p2559353414-klapan-obratnyj-kruglyj.html</url>
-        <price>833</price>
+        <price>916</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан зворотний круглий оцинкований вентиляційний 400 мм КЗК</name>
@@ -8957,7 +8867,7 @@
       </offer>
       <offer id="RDф100" available="true">
         <url>https://newwind.net.ua/ua/p2571515950-klapan-drosselnyj-kruglyj.html</url>
-        <price>255</price>
+        <price>277</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан дросельний круглий оцинкований з ручкою і заслонкою 100 мм RD</name>
@@ -9760,10 +9670,10 @@
         <price>1200840</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–30%Залишилось 10 днів</name>
+        <name>–30%Залишилось 9 днів</name>
         <vendorCode>VO2448</vendorCode>
         <picture>https://images.prom.ua/6323647015_w249_h200_teploventilyator-stoyachij-i.jpg</picture>
-        <description>&lt;![CDATA[–30%Залишилось 10 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–30%Залишилось 9 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO0025" available="true">
         <url>https://newwind.net.ua/ua/p2181026465-bytovoj-nastolnyj-ventilyator.html</url>
@@ -9800,10 +9710,10 @@
         <price>23281979</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
+        <name>–15%Залишилось 28 днів</name>
         <vendorCode>VO0605</vendorCode>
         <picture>https://images.prom.ua/5742341784_w249_h200_ultrazvukovij-zvolozhuvach-povitrya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO0658" available="true">
         <url>https://newwind.net.ua/ua/p2594334761-bytovoj-nastolnyj-ventilyator.html</url>
@@ -9820,10 +9730,10 @@
         <price>1082920</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
+        <name>–15%Залишилось 28 днів</name>
         <vendorCode>VO0855</vendorCode>
         <picture>https://images.prom.ua/5737122031_w249_h200_ultrazvukovij-usb-zvolozhuvach-povitrya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO1941" available="true">
         <url>https://newwind.net.ua/ua/p2595271243-bytovoj-nastolnyj-ventilyator.html</url>
@@ -9860,10 +9770,10 @@
         <price>14371221</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
+        <name>–15%Залишилось 28 днів</name>
         <vendorCode>VO0849</vendorCode>
         <picture>https://images.prom.ua/6629369404_w249_h200_ultrazvukovij-zvolozhuvach-povitrya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO0020" available="true">
         <url>https://newwind.net.ua/ua/p2181003221-bytovoj-nastolnyj-ventilyator.html</url>
@@ -9890,10 +9800,10 @@
         <price>24352070</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>Новинка–15%Залишилось 29 днів</name>
+        <name>Новинка–15%Залишилось 28 днів</name>
         <vendorCode>VO0443</vendorCode>
         <picture>https://images.prom.ua/7842953449_w249_h200_povitryana-zavisa-volteno.jpg</picture>
-        <description>&lt;![CDATA[Новинка–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[Новинка–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO2137" available="true">
         <url>https://newwind.net.ua/ua/p2183948817-vozduhoochistitel-volteno-vo2137.html</url>
@@ -9930,10 +9840,10 @@
         <price>80376831</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
+        <name>–15%Залишилось 28 днів</name>
         <vendorCode>VO2138</vendorCode>
         <picture>https://images.prom.ua/5744309860_w249_h200_ochischuvach-povitrya-volteno.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO0857" available="true">
         <url>https://newwind.net.ua/ua/p2190185005-ultrazvukovoj-uvlazhnitel-vozduha.html</url>
@@ -9950,30 +9860,30 @@
         <price>23181970</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
+        <name>–15%Залишилось 28 днів</name>
         <vendorCode>VO2140</vendorCode>
         <picture>https://images.prom.ua/5742401430_w249_h200_zvolozhuvach-povitrya-z.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO0854" available="true">
         <url>https://newwind.net.ua/ua/p2191917171-ultrazvukovoj-uvlazhnitel-vozduha.html</url>
         <price>27352325</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
+        <name>–15%Залишилось 28 днів</name>
         <vendorCode>VO0854</vendorCode>
         <picture>https://images.prom.ua/5743729578_w249_h200_ultrazvukovij-zvolozhuvach-povitrya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO3001" available="true">
         <url>https://newwind.net.ua/ua/p2191938577-ultrazvukovoj-uvlazhnitel-distantsionnym.html</url>
         <price>34692949</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
+        <name>–15%Залишилось 28 днів</name>
         <vendorCode>VO3001</vendorCode>
         <picture>https://images.prom.ua/5743776124_w249_h200_ultrazvukovij-zvolozhuvach-povitrya.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO0848" available="true">
         <url>https://newwind.net.ua/ua/p2593578281-ultrazvukovoj-uvlazhnitel-vozduha.html</url>
@@ -9984,16 +9894,6 @@
         <vendorCode>VO0848</vendorCode>
         <picture>https://images.prom.ua/6629362543_w249_h200_ultrazvukovij-zvolozhuvach-povitrya.jpg</picture>
         <description>&lt;![CDATA[Ультразвуковий зволожувач повітря Volteno VO0848 — купити в інтернет-магазині NewWind.]]&gt;</description>
-      </offer>
-      <offer id="VO0276" available="true">
-        <url>https://newwind.net.ua/ua/p2378807867-maslyanyj-radiator-obogrevatel.html</url>
-        <price>20781766</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
-        <vendorCode>VO0276</vendorCode>
-        <picture>https://images.prom.ua/5175113322_w249_h200_maslyanij-radiator-obigrivach.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO2564" available="true">
         <url>https://newwind.net.ua/ua/p2607476176-bytovoj-napolnyj-ventilyator.html</url>
@@ -10020,10 +9920,10 @@
         <price>16441397</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <name>–15%Залишилось 29 днів</name>
+        <name>–15%Залишилось 28 днів</name>
         <vendorCode>VO0278</vendorCode>
         <picture>https://images.prom.ua/6899182835_w249_h200_obigrivach-keramichnij-povorotnij.jpg</picture>
-        <description>&lt;![CDATA[–15%Залишилось 29 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
+        <description>&lt;![CDATA[–15%Залишилось 28 днів — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO2557" available="true">
         <url>https://newwind.net.ua/ua/p3028043700-bytovoj-napolnyj-ventilyator.html</url>
@@ -10254,6 +10154,16 @@
         <vendorCode>5226635000</vendorCode>
         <picture>https://images.prom.ua/7098919516_w249_h200_povitryana-zavisa-z.jpg</picture>
         <description>&lt;![CDATA[Повітряна завіса з електричним нагрівачем Soler&amp;Palau COR-9-1500 N — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
+      <offer id="1-4-2801-0157" available="true">
+        <url>https://newwind.net.ua/ua/p3311823439-kontroller-dlya-vodyanogo.html</url>
+        <price>4300</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Контролер для водяного тепловентилятора HMI VOLCANO HY EC</name>
+        <vendorCode>1-4-2801-0157</vendorCode>
+        <picture>https://images.prom.ua/7975389008_w249_h200_kontroler-dlya-vodyanogo.jpg</picture>
+        <description>&lt;![CDATA[Контролер для водяного тепловентилятора HMI VOLCANO HY EC — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="ІСЕ-09W" available="true">
         <url>https://newwind.net.ua/ua/p2598037093-konditsioner-nastennyj-kaisai.html</url>
@@ -10515,6 +10425,36 @@
         <picture>https://images.prom.ua/6893238239_w249_h200_teploventilyator-vodyanij-volcano.jpg</picture>
         <description>&lt;![CDATA[Тепловентилятор водяний VOLCANO VR1 EC — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
+      <offer id="1-4-0101-0443" available="true">
+        <url>https://newwind.net.ua/ua/p3305944773-teploventilyator-vodyanoj-volcano.html</url>
+        <price>25020</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Тепловентилятор водяний VOLCANO VR2 EC</name>
+        <vendorCode>1-4-0101-0443</vendorCode>
+        <picture>https://images.prom.ua/6893238239_w249_h200_teploventilyator-vodyanij-volcano.jpg</picture>
+        <description>&lt;![CDATA[Тепловентилятор водяний VOLCANO VR2 EC — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
+      <offer id="1-4-0101-0448" available="true">
+        <url>https://newwind.net.ua/ua/p3311817420-teploventilyator-vodyanoj-volcano.html</url>
+        <price>26200</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Тепловентилятор водяний VOLCANO VR3 EC</name>
+        <vendorCode>1-4-0101-0448</vendorCode>
+        <picture>https://images.prom.ua/6893238239_w249_h200_teploventilyator-vodyanij-volcano.jpg</picture>
+        <description>&lt;![CDATA[Тепловентилятор водяний VOLCANO VR3 EC — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
+      <offer id="1-4-0101-0626" available="true">
+        <url>https://newwind.net.ua/ua/p3311921405-teploventilyator-vodyanoj-volcano.html</url>
+        <price>36840</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Тепловентилятор водяний VOLCANO VR4 EC</name>
+        <vendorCode>1-4-0101-0626</vendorCode>
+        <picture>https://images.prom.ua/6893238239_w249_h200_teploventilyator-vodyanij-volcano.jpg</picture>
+        <description>&lt;![CDATA[Тепловентилятор водяний VOLCANO VR4 EC — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
       <offer id="1-4-0101-0445" available="true">
         <url>https://newwind.net.ua/ua/p2797781879-teploventilyator-vodyanoj-volcano.html</url>
         <price>16800</price>
@@ -10645,6 +10585,76 @@
         <picture>https://images.prom.ua/7682291939_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
         <description>&lt;![CDATA[Витяжний вентилятор прихованого монтажу з таймером та датчиком вологості airRoxy dRim 125 hs bb білий — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
+      <offer id="GREY" available="true">
+        <url>https://newwind.net.ua/ua/p2814212963-modul-ckrytogo-montazha.html</url>
+        <price>2280</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Модуль прихованого монтажу для вентиляторів airRoxy dRim 100 та 125 мм сірий</name>
+        <vendorCode>GREY</vendorCode>
+        <picture>https://images.prom.ua/7687401324_w249_h200_modul-prihovanogo-montazhu.jpg</picture>
+        <description>&lt;![CDATA[Модуль прихованого монтажу для вентиляторів airRoxy dRim 100 та 125 мм сірий — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
+      <offer id="100GREY" available="true">
+        <url>https://newwind.net.ua/ua/p2814217379-vytyazhnoj-ventilyator-skrytogo.html</url>
+        <price>3659</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Витяжний вентилятор прихованого монтажу на кулькових підшипниках airRoxy dRim 100 s bb сірий</name>
+        <vendorCode>100GREY</vendorCode>
+        <picture>https://images.prom.ua/7687401324_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
+        <description>&lt;![CDATA[Витяжний вентилятор прихованого монтажу на кулькових підшипниках airRoxy dRim 100 s bb сірий — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
+      <offer id="100tsGREY" available="true">
+        <url>https://newwind.net.ua/ua/p2814218337-vytyazhnoj-ventilyator-skrytogo.html</url>
+        <price>4353</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Витяжний вентилятор прихованого монтажу з таймером на кулькових підшипниках airRoxy dRim 100 ts bb сірий</name>
+        <vendorCode>100tsGREY</vendorCode>
+        <picture>https://images.prom.ua/7687401324_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
+        <description>&lt;![CDATA[Витяжний вентилятор прихованого монтажу з таймером на кулькових підшипниках airRoxy dRim 100 ts bb сірий — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
+      <offer id="100hsGREY" available="true">
+        <url>https://newwind.net.ua/ua/p2814218772-vytyazhnoj-ventilyator-skrytogo.html</url>
+        <price>4500</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Витяжний вентилятор прихованого монтажу з таймером та датчиком вологості airRoxy dRim 100 hs bb сірий</name>
+        <vendorCode>100hsGREY</vendorCode>
+        <picture>https://images.prom.ua/7687401324_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
+        <description>&lt;![CDATA[Витяжний вентилятор прихованого монтажу з таймером та датчиком вологості airRoxy dRim 100 hs bb сірий — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
+      <offer id="125GREY" available="true">
+        <url>https://newwind.net.ua/ua/p2814220618-vytyazhnoj-ventilyator-skrytogo.html</url>
+        <price>3854</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Витяжний вентилятор прихованого монтажу на кулькових підшипниках airRoxy dRim 125 s bb сірий</name>
+        <vendorCode>125GREY</vendorCode>
+        <picture>https://images.prom.ua/7687401324_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
+        <description>&lt;![CDATA[Витяжний вентилятор прихованого монтажу на кулькових підшипниках airRoxy dRim 125 s bb сірий — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
+      <offer id="125tsGREY" available="true">
+        <url>https://newwind.net.ua/ua/p2814227665-vytyazhnoj-ventilyator-skrytogo.html</url>
+        <price>4544</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Витяжний вентилятор прихованого монтажу з таймером на кулькових підшипниках  airRoxy dRim 125 ts bb сірий</name>
+        <vendorCode>125tsGREY</vendorCode>
+        <picture>https://images.prom.ua/7687401324_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
+        <description>&lt;![CDATA[Витяжний вентилятор прихованого монтажу з таймером на кулькових підшипниках  airRoxy dRim 125 ts bb сірий — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
+      <offer id="125hsGREY" available="true">
+        <url>https://newwind.net.ua/ua/p2814232009-vytyazhnoj-ventilyator-skrytogo.html</url>
+        <price>4694</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Витяжний вентилятор прихованого монтажу з таймером та датчиком вологості airRoxy dRim 125 hs bb сірий</name>
+        <vendorCode>125hsGREY</vendorCode>
+        <picture>https://images.prom.ua/7687401324_w249_h200_vityazhnij-ventilyator-prihovanogo.jpg</picture>
+        <description>&lt;![CDATA[Витяжний вентилятор прихованого монтажу з таймером та датчиком вологості airRoxy dRim 125 hs bb сірий — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
       <offer id="02-212" available="true">
         <url>https://newwind.net.ua/ua/p2093767095-reshetka-ventilyatsionnaya-kruglaya.html</url>
         <price>67</price>
@@ -10734,6 +10744,16 @@
         <vendorCode>01-013</vendorCode>
         <picture>https://images.prom.ua/3027718850_w249_h200_ventilyator-vityazhnij-dlya.jpg</picture>
         <description>&lt;![CDATA[Вентилятор витяжний  для ванної АirRoxy pRemium 100 S білий 01-013 — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
+      <offer id="01-070" available="true">
+        <url>https://newwind.net.ua/ua/p1454905014-vytyazhnoj-ventilyator-datchikom.html</url>
+        <price>2414</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Вентилятор витяжний з датчиком вологості та таймером АirRoxy dRim 125 HS BB білий  01-070</name>
+        <vendorCode>01-070</vendorCode>
+        <picture>https://images.prom.ua/2797357249_w249_h200_ventilyator-vityazhnij-z.jpg</picture>
+        <description>&lt;![CDATA[Вентилятор витяжний з датчиком вологості та таймером АirRoxy dRim 125 HS BB білий  01-070 — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="01-093" available="true">
         <url>https://newwind.net.ua/ua/p1458384436-vytyazhnoj-ventilyator-dlya.html</url>
@@ -10834,6 +10854,16 @@
         <vendorCode>03-006А</vendorCode>
         <picture>https://images.prom.ua/5385419126_w249_h200_povitroprovid-kruglij-alyuminiyevij.jpg</picture>
         <description>&lt;![CDATA[Повітропровід круглий алюмінієвий неізольований гнучкий діаметром 100 мм довжина 3 м 03-006A — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
+      <offer id="03-002А" available="true">
+        <url>https://newwind.net.ua/ua/p2298391240-vozduhovod-kruglyj-alyuminievyj.html</url>
+        <price>480</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Повітропровід круглий алюмінієвий неізольований гнучкий діаметром 80 мм довжина 3 м 03-002A</name>
+        <vendorCode>03-002А</vendorCode>
+        <picture>https://images.prom.ua/6137738552_w249_h200_povitroprovid-kruglij-alyuminiyevij.jpg</picture>
+        <description>&lt;![CDATA[Повітропровід круглий алюмінієвий неізольований гнучкий діаметром 80 мм довжина 3 м 03-002A — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="03-009A" available="true">
         <url>https://newwind.net.ua/ua/p2338326640-vozduhovod-kruglyj-alyuminievyj.html</url>
@@ -11517,7 +11547,7 @@
       </offer>
       <offer id="КДКпф125" available="true">
         <url>https://newwind.net.ua/ua/p1789791148-klapan-drosselnyj-kruglyj.html</url>
-        <price>287</price>
+        <price>316</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан дросельний круглий оцинкований з ручкою та заслінкою 125 мм КДКп</name>
@@ -11527,7 +11557,7 @@
       </offer>
       <offer id="КДКпф100" available="true">
         <url>https://newwind.net.ua/ua/p1789750093-klapan-drosselnyj-kruglyj.html</url>
-        <price>255</price>
+        <price>277</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан дросельний круглий оцинкований з ручкою і заслінкою 100 мм КДКп</name>
@@ -11537,7 +11567,7 @@
       </offer>
       <offer id="КЗКф100" available="true">
         <url>https://newwind.net.ua/ua/p1789800928-klapan-obratnyj-kruglyj.html</url>
-        <price>151</price>
+        <price>167</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан зворотний круглий оцинкований вентиляційний 100 мм КЗК</name>
@@ -11547,7 +11577,7 @@
       </offer>
       <offer id="КЗКф125" available="true">
         <url>https://newwind.net.ua/ua/p1789812061-klapan-obratnyj-kruglyj.html</url>
-        <price>193</price>
+        <price>212</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан зворотний круглий оцинкований вентиляційний 125 мм КЗК</name>
@@ -11557,7 +11587,7 @@
       </offer>
       <offer id="КЗКф150" available="true">
         <url>https://newwind.net.ua/ua/p1789812545-klapan-obratnyj-kruglyj.html</url>
-        <price>203</price>
+        <price>224</price>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
         <name>Клапан зворотний круглий оцинкований вентиляційний 150 мм КЗК</name>
@@ -12094,6 +12124,16 @@
         <vendorCode>VO0284</vendorCode>
         <picture>https://images.prom.ua/6311937889_w249_h200_obigrivach-kvartsovij-volteno.jpg</picture>
         <description>&lt;![CDATA[Обігрівач кварцовий Volteno 800 Вт VO0284 — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
+      <offer id="VO0276" available="true">
+        <url>https://newwind.net.ua/ua/p2378807867-maslyanyj-radiator-obogrevatel.html</url>
+        <price>2078</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Масляний радіатор обігрівач 5 ребер Volteno 500 Вт mini VO0276 чорний</name>
+        <vendorCode>VO0276</vendorCode>
+        <picture>https://images.prom.ua/5175113322_w249_h200_maslyanij-radiator-obigrivach.jpg</picture>
+        <description>&lt;![CDATA[Масляний радіатор обігрівач 5 ребер Volteno 500 Вт mini VO0276 чорний — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="VO0277" available="true">
         <url>https://newwind.net.ua/ua/p2378819693-maslyanyj-radiator-obogrevatel.html</url>
