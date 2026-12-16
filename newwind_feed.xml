@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<yml_catalog date="2026-12-15 22:22">
+<yml_catalog date="2026-12-16 13:49">
   <shop>
     <name>NewWind</name>
     <company>NewWind</company>
@@ -4604,16 +4604,6 @@
         <vendorCode>03-024А</vendorCode>
         <picture>https://images.prom.ua/5385419582_w249_h200_povitroprovid-kruglij-alyuminiyevij.jpg</picture>
         <description>&lt;![CDATA[Повітропровід круглий алюмінієвий неізольований гнучкий діаметром 350 мм довжина 3 м 03-024A — купити в інтернет-магазині NewWind.]]&gt;</description>
-      </offer>
-      <offer id="03-025А" available="true">
-        <url>https://newwind.net.ua/ua/p2743854296-vozduhovod-kruglyj-alyuminievyj.html</url>
-        <price>2148</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <name>Повітропровід круглий алюмінієвий неізольований гнучкий діаметром 400 мм довжина 3 м 03-025A</name>
-        <vendorCode>03-025А</vendorCode>
-        <picture>https://images.prom.ua/5385419582_w249_h200_povitroprovid-kruglij-alyuminiyevij.jpg</picture>
-        <description>&lt;![CDATA[Повітропровід круглий алюмінієвий неізольований гнучкий діаметром 400 мм довжина 3 м 03-025A — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="03-016А" available="true">
         <url>https://newwind.net.ua/ua/p2888541758-vozduhovod-kruglyj-alyuminievyj.html</url>
@@ -10894,6 +10884,16 @@
         <vendorCode>03-004А</vendorCode>
         <picture>https://images.prom.ua/6137738552_w249_h200_povitroprovid-kruglij-alyuminiyevij.jpg</picture>
         <description>&lt;![CDATA[Повітропровід круглий алюмінієвий неізольований гнучкий діаметром 90 мм довжина 3 м 03-004A — купити в інтернет-магазині NewWind.]]&gt;</description>
+      </offer>
+      <offer id="03-025А" available="true">
+        <url>https://newwind.net.ua/ua/p2743854296-vozduhovod-kruglyj-alyuminievyj.html</url>
+        <price>2148</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <name>Повітропровід круглий алюмінієвий неізольований гнучкий діаметром 400 мм довжина 3 м 03-025A</name>
+        <vendorCode>03-025А</vendorCode>
+        <picture>https://images.prom.ua/5385419582_w249_h200_povitroprovid-kruglij-alyuminiyevij.jpg</picture>
+        <description>&lt;![CDATA[Повітропровід круглий алюмінієвий неізольований гнучкий діаметром 400 мм довжина 3 м 03-025A — купити в інтернет-магазині NewWind.]]&gt;</description>
       </offer>
       <offer id="03-003А" available="true">
         <url>https://newwind.net.ua/ua/p2852322459-vozduhovod-kruglyj-alyuminievyj.html</url>
